@@ -1,0 +1,59 @@
+h1{
+    font-style: italic;
+    font-size: 40px;
+}
+
+p{
+    border-style:outset;
+    border-width: 5px;
+    border-color: greenyellow;
+    background-color: greenyellow;
+    border-radius: 10px;
+    padding: 5px;
+    text-align: center;
+    font-size: 20px;
+    margin-right: 75%;
+    margin-left: 10%;
+}
+
+body{
+    background: linear-gradient(orange, lightgreen);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+form{
+    border-style:outset;
+    border-width:5px;
+    font-size: 25px;
+    text-align: center;
+    margin-left: 25%;
+    margin-right: 25%;
+}
+
+.big{
+    width: 600px;
+    height: 100px;
+}
+
+
+a{
+    text-decoration: none;
+}
+
+
+option{
+    text-align: left;
+    text-align-last: left;
+    user-select: 'text';
+    
+}
+
+select{
+    text-align: left;
+    overflow: hidden;
+    text-overflow: ellipsis; /* Add ellipsis for overflowed text */
+    white-space: nowrap;
+}
+
+optgroup { font-size:40px; }
